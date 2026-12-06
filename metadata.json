@@ -1,0 +1,6 @@
+{
+  "name": "DevConnect – Web Development Hub",
+  "description": "An editorial web development community hub where creativity meets code, featuring clean typography, thoughtful structure, and community membership.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
